@@ -1,9 +1,11 @@
 **Input:** matrix_filtered_201_241.tsv (GreenTF dataset matrix)
+
 **Matrix to bed conversion**
 ```
 python3 matrix_to_bed.py
 ```
 This creates GreenTF_bins.bed file in the same directory.
+
 **FIMO score**: inputs - GreenTF_bins.bed and gem07_shuffle03 folder
 ```
 bash motifscore.sh
