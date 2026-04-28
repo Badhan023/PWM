@@ -1,0 +1,10 @@
+*.bed
+*.bed7
+*.npy
+*.npz
+*.h5
+*.mat
+*.log
+data/
+gem07_shuffle03/
+GreenTF_PWM/
