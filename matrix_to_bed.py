@@ -8,4 +8,4 @@ for r in df["region"]:
     bed.append([f"chr{chrom}", int(start), int(end), r])
 
 bed_df = pd.DataFrame(bed, columns=["chr", "start", "end", "name"])
-bed_df.to_csv("GreenTF_bins.bed", sep="\t", header=False, index=False)
+bed_df.to_csv("/scratch/bd2866/GreenTF_dataset/GreenTF_bins.bed", sep="\t", header=False, index=False)

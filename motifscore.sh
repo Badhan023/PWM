@@ -1,6 +1,6 @@
 #!/bin/bash
 
-BINS=/scratch/bd2866/motif_scan/GreenTF_bins.bed
+BINS=/scratch/bd2866/GreenTF_dataset/GreenTF_bins.bed
 DAP_ROOT=/scratch/bd2866/motif_scan/gem07_shuffle03
 OUT_ROOT=/scratch/bd2866/motif_scan/GreenTF_PWM
 
@@ -24,7 +24,7 @@ while read -r FIMO; do
     TF_DIR=$OUT_ROOT/$DAP_ID
     mkdir -p $TF_DIR
 
-    OUT_RAW=$TF_DIR/max_score.bed
+    OUT_RAW=$TF_DIR/max_score.beds
     OUT_CLEAN=$TF_DIR/max_score_clean.bed
 
     if [ -f "$OUT_CLEAN" ]; then
