@@ -11,3 +11,8 @@ This creates GreenTF_bins.bed file in the same directory.
 bash motifscore.sh
 ```
 This will create a GreenTF_PWM/ directory with one folder per DAP_ID. Each DAP_ID holds max_score.bed and max_score_clean.bed, where the max_core.bed holds the raw score, and the max_score_clean.bed replaces the no overlap(.) with (minimum score - 1).
+
+**Evaluation of PWM scores**
+```
+python3 evaluation.py
+```
