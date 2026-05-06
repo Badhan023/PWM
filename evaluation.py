@@ -9,7 +9,7 @@ import matplotlib.pyplot as plt
 # Paths
 # ----------------------------
 PWM_DIR = "/scratch/bd2866/motif_scan/GreenTF_PWM"
-MATRIX_FILE = "/scratch/bd2866/GreenTF_dataset/matrix_filtered_201_241.tsv"
+MATRIX_FILE = "/scratch/bd2866/GreenTF_dataset/matrix_filtered_241.tsv"
 
 # ----------------------------
 # Load matrix
@@ -142,6 +142,19 @@ print("Mean AUROC:", res_df["AUROC"].mean())
 print("Mean AUPRC:", res_df["AUPRC"].mean())
 print("Median AUROC:", res_df["AUROC"].median())
 print("Median AUPRC:", res_df["AUPRC"].median())
+
+# ----------------------------
+# Save summary
+# ----------------------------
+summary_file = "evaluation.txt"
+
+with open(summary_file, "w") as f:
+    f.write(f"Mean AUROC: {res_df['AUROC'].mean():.6f}\n")
+    f.write(f"Mean AUPRC: {res_df['AUPRC'].mean():.6f}\n")
+    f.write(f"Median AUROC: {res_df['AUROC'].median():.6f}\n")
+    f.write(f"Median AUPRC: {res_df['AUPRC'].median():.6f}\n")
+
+print(f"\nSummary saved to {summary_file}")
 
 # ----------------------------
 # Correlation
