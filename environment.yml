@@ -28,4 +28,3 @@ dependencies:
     - tzdata==2026.1
     - zipp==3.23.0
 
-prefix: "/scratch/bd2866/mamba_storage/envs/meme_env"
