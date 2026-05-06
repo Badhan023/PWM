@@ -1,3 +1,12 @@
+**Installation**
+```
+# Create the environment from the yml file
+micromamba create -f environment.yml
+
+# Activate it
+micromamba activate meme_env
+```
+
 **Input:** matrix_filtered_201_241.tsv (GreenTF dataset matrix)
 
 **Matrix to bed conversion**
